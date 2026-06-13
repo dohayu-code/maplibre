@@ -1,0 +1,1323 @@
+[
+  {
+    "abbr": "A.C.Is.",
+    "name": "Ashmore and Cartier Is.",
+    "ko_name": "애쉬모어 및 카르티에 제도"
+  },
+  {
+    "abbr": "Auz.",
+    "name": "Australia",
+    "ko_name": "호주"
+  },
+  {
+    "abbr": "C.S.I.",
+    "name": "Coral Sea Is.",
+    "ko_name": "코럴해 제도"
+  },
+  {
+    "abbr": "Fiji",
+    "name": "Fiji",
+    "ko_name": "피지"
+  },
+  {
+    "abbr": "Indo.",
+    "name": "Indonesia",
+    "ko_name": "인도네시아"
+  },
+  {
+    "abbr": "Ind. Oc. Ter.",
+    "name": "Indian Ocean Ter.",
+    "ko_name": "인도양 영토"
+  },
+  {
+    "abbr": "New C.",
+    "name": "New Caledonia",
+    "ko_name": "뉴칼레도니아"
+  },
+  {
+    "abbr": "Nfk. I.",
+    "name": "Norfolk Island",
+    "ko_name": "노퍽섬"
+  },
+  {
+    "abbr": "Nauru",
+    "name": "Nauru",
+    "ko_name": "나우루"
+  },
+  {
+    "abbr": "N.Z.",
+    "name": "New Zealand",
+    "ko_name": "뉴질랜드"
+  },
+  {
+    "abbr": "P.N.G.",
+    "name": "Papua New Guinea",
+    "ko_name": "파푸아뉴기니"
+  },
+  {
+    "abbr": "Sing.",
+    "name": "Singapore",
+    "ko_name": "싱가포르"
+  },
+  {
+    "abbr": "S. Is.",
+    "name": "Solomon Is.",
+    "ko_name": "솔로몬 제도"
+  },
+  {
+    "abbr": "E.T.",
+    "name": "East Timor",
+    "ko_name": "동티모르"
+  },
+  {
+    "abbr": "Tuv.",
+    "name": "Tuvalu",
+    "ko_name": "투발루"
+  },
+  {
+    "abbr": "Van.",
+    "name": "Vanuatu",
+    "ko_name": "바누아투"
+  },
+  {
+    "abbr": "Ang.",
+    "name": "Angola",
+    "ko_name": "앙골라"
+  },
+  {
+    "abbr": "Fr. S.A.L.",
+    "name": "Fr. S. and Antarctic Lands",
+    "ko_name": "프랑스령 남극 및 남극 대륙"
+  },
+  {
+    "abbr": "Bur.",
+    "name": "Burundi",
+    "ko_name": "부룬디"
+  },
+  {
+    "abbr": "Bwa.",
+    "name": "Botswana",
+    "ko_name": "보츠와나"
+  },
+  {
+    "abbr": "D.R.C.",
+    "name": "Congo (Kinshasa)",
+    "ko_name": "콩고(킨샤사)"
+  },
+  {
+    "abbr": "Rep. Congo",
+    "name": "Congo (Brazzaville)",
+    "ko_name": "콩고(브라자빌)"
+  },
+  {
+    "abbr": "Com.",
+    "name": "Comoros",
+    "ko_name": "코모로"
+  },
+  {
+    "abbr": "Gabon",
+    "name": "Gabon",
+    "ko_name": "가봉"
+  },
+  {
+    "abbr": "Eq. G.",
+    "name": "Eq. Guinea",
+    "ko_name": "에콰도르 기니"
+  },
+  {
+    "abbr": "H.M.Is.",
+    "name": "Heard I. and McDonald Is.",
+    "ko_name": "허드 섬과 맥도널드 섬"
+  },
+  {
+    "abbr": "I.O.T.",
+    "name": "Br. Indian Ocean Ter.",
+    "ko_name": "인도양 영토"
+  },
+  {
+    "abbr": "Ken.",
+    "name": "Kenya",
+    "ko_name": "케냐"
+  },
+  {
+    "abbr": "Les.",
+    "name": "Lesotho",
+    "ko_name": "레소토"
+  },
+  {
+    "abbr": "Mad.",
+    "name": "Madagascar",
+    "ko_name": "마다가스카르"
+  },
+  {
+    "abbr": "Moz.",
+    "name": "Mozambique",
+    "ko_name": "모잠비크"
+  },
+  {
+    "abbr": "Mus.",
+    "name": "Mauritius",
+    "ko_name": "모리셔스"
+  },
+  {
+    "abbr": "Mal.",
+    "name": "Malawi",
+    "ko_name": "말라위"
+  },
+  {
+    "abbr": "Nam.",
+    "name": "Namibia",
+    "ko_name": "나미비아"
+  },
+  {
+    "abbr": "Rwa.",
+    "name": "Rwanda",
+    "ko_name": "르완다"
+  },
+  {
+    "abbr": "S.T.P.",
+    "name": "Sao Tome and Principe",
+    "ko_name": "상투메 프린시페"
+  },
+  {
+    "abbr": "Swz.",
+    "name": "Swaziland",
+    "ko_name": "스와질란드"
+  },
+  {
+    "abbr": "Syc.",
+    "name": "Seychelles",
+    "ko_name": "세이셸"
+  },
+  {
+    "abbr": "Tanz.",
+    "name": "Tanzania",
+    "ko_name": "탄자니아"
+  },
+  {
+    "abbr": "Uga.",
+    "name": "Uganda",
+    "ko_name": "우간다"
+  },
+  {
+    "abbr": "S.Af.",
+    "name": "South Africa",
+    "ko_name": "남아프리카공화국"
+  },
+  {
+    "abbr": "Zambia",
+    "name": "Zambia",
+    "ko_name": "잠비아"
+  },
+  {
+    "abbr": "Zimb.",
+    "name": "Zimbabwe",
+    "ko_name": "짐바브웨"
+  },
+  {
+    "abbr": "Arg.",
+    "name": "Argentina",
+    "ko_name": "아르헨티나"
+  },
+  {
+    "abbr": "Bolivia",
+    "name": "Bolivia",
+    "ko_name": "볼리비아"
+  },
+  {
+    "abbr": "Brazil",
+    "name": "Brazil",
+    "ko_name": "브라질"
+  },
+  {
+    "abbr": "Chile",
+    "name": "Chile",
+    "ko_name": "칠레"
+  },
+  {
+    "abbr": "Ecu.",
+    "name": "Ecuador",
+    "ko_name": "에콰도르"
+  },
+  {
+    "abbr": "Flk. Is.",
+    "name": "Falkland Is.",
+    "ko_name": "포클랜드 제도"
+  },
+  {
+    "abbr": "Peru",
+    "name": "Peru",
+    "ko_name": "페루"
+  },
+  {
+    "abbr": "Para.",
+    "name": "Paraguay",
+    "ko_name": "파라과이"
+  },
+  {
+    "abbr": "S.G. Is.",
+    "name": "S. Geo. and the Islands",
+    "ko_name": "남부 조지아 및 주변 섬들"
+  },
+  {
+    "abbr": "St.H.",
+    "name": "Saint Helena",
+    "ko_name": "세인트헬레나"
+  },
+  {
+    "abbr": "Ury.",
+    "name": "Uruguay",
+    "ko_name": "우루과이"
+  },
+  {
+    "abbr": "Bang.",
+    "name": "Bangladesh",
+    "ko_name": "방글라데시"
+  },
+  {
+    "abbr": "Brunei",
+    "name": "Brunei",
+    "ko_name": "브루나이"
+  },
+  {
+    "abbr": "Bhutan",
+    "name": "Bhutan",
+    "ko_name": "부탄"
+  },
+  {
+    "abbr": "China",
+    "name": "China",
+    "ko_name": "중국"
+  },
+  {
+    "abbr": "F.S.M.",
+    "name": "Micronesia",
+    "ko_name": "미크로네시아"
+  },
+  {
+    "abbr": "Guam",
+    "name": "Guam",
+    "ko_name": "괌"
+  },
+  {
+    "abbr": "H.K.",
+    "name": "Hong Kong",
+    "ko_name": "홍콩"
+  },
+  {
+    "abbr": "Japan",
+    "name": "Japan",
+    "ko_name": "일본"
+  },
+  {
+    "abbr": "Camb.",
+    "name": "Cambodia",
+    "ko_name": "캄보디아"
+  },
+  {
+    "abbr": "",
+    "name": "",
+    "ko_name": ""
+  },
+  {
+    "abbr": "S.Kor.",
+    "name": "S. Korea",
+    "ko_name": "한국"
+  },
+  {
+    "abbr": "Laos",
+    "name": "Laos",
+    "ko_name": "라오스"
+  },
+  {
+    "abbr": "Mac.",
+    "name": "Macau",
+    "ko_name": "마카오"
+  },
+  {
+    "abbr": "M. Is.",
+    "name": "Marshall Is.",
+    "ko_name": "마셜 제도"
+  },
+  {
+    "abbr": "Myan.",
+    "name": "Myanmar",
+    "ko_name": "미얀마"
+  },
+  {
+    "abbr": "Mong.",
+    "name": "Mongolia",
+    "ko_name": "몽골"
+  },
+  {
+    "abbr": "N.M.I.",
+    "name": "N. Mariana Is.",
+    "ko_name": "북마리아나 제도"
+  },
+  {
+    "abbr": "Malay.",
+    "name": "Malaysia",
+    "ko_name": "말레이시아"
+  },
+  {
+    "abbr": "Nauru",
+    "name": "Nauru",
+    "ko_name": "나우루"
+  },
+  {
+    "abbr": "Phil.",
+    "name": "Philippines",
+    "ko_name": "필리핀"
+  },
+  {
+    "abbr": "Palau",
+    "name": "Palau",
+    "ko_name": "팔라우"
+  },
+  {
+    "abbr": "N. Kor.",
+    "name": "N. Korea",
+    "ko_name": "북한"
+  },
+  {
+    "abbr": "Rus.",
+    "name": "Russia",
+    "ko_name": "러시아"
+  },
+  {
+    "abbr": "Sing.",
+    "name": "Singapore",
+    "ko_name": "싱가포르"
+  },
+  {
+    "abbr": "Thai.",
+    "name": "Thailand",
+    "ko_name": "태국"
+  },
+  {
+    "abbr": "Taiwan",
+    "name": "Taiwan",
+    "ko_name": "대만"
+  },
+  {
+    "abbr": "Viet.",
+    "name": "Vietnam",
+    "ko_name": "베트남"
+  },
+  {
+    "abbr": "Afg.",
+    "name": "Afghanistan",
+    "ko_name": "아프가니스탄"
+  },
+  {
+    "abbr": "Alb.",
+    "name": "Albania",
+    "ko_name": "알바니아"
+  },
+  {
+    "abbr": "Aland",
+    "name": "Aland",
+    "ko_name": "올란드제도"
+  },
+  {
+    "abbr": "And.",
+    "name": "Andorra",
+    "ko_name": "안도라"
+  },
+  {
+    "abbr": "U.A.E.",
+    "name": "United Arab Emirates",
+    "ko_name": "아랍에미리트"
+  },
+  {
+    "abbr": "Arm.",
+    "name": "Armenia",
+    "ko_name": "아르메니아"
+  },
+  {
+    "abbr": "Aust.",
+    "name": "Austria",
+    "ko_name": "오스트리아"
+  },
+  {
+    "abbr": "Aze.",
+    "name": "Azerbaijan",
+    "ko_name": "아제르바이잔"
+  },
+  {
+    "abbr": "Belg.",
+    "name": "Belgium",
+    "ko_name": "벨기에"
+  },
+  {
+    "abbr": "Benin",
+    "name": "Benin",
+    "ko_name": "베냉"
+  },
+  {
+    "abbr": "B.F.",
+    "name": "Burkina Faso",
+    "ko_name": "부르키나파소"
+  },
+  {
+    "abbr": "Bang.",
+    "name": "Bangladesh",
+    "ko_name": "방글라데시"
+  },
+  {
+    "abbr": "Bulg.",
+    "name": "Bulgaria",
+    "ko_name": "불가리아"
+  },
+  {
+    "abbr": "Bahr.",
+    "name": "Bahrain",
+    "ko_name": "바레인"
+  },
+  {
+    "abbr": "B.H.",
+    "name": "Bosnia and Herz.",
+    "ko_name": "보스니아 헤르체고비나"
+  },
+  {
+    "abbr": "Bela.",
+    "name": "Belarus",
+    "ko_name": "벨라루스"
+  },
+  {
+    "abbr": "Bhutan",
+    "name": "Bhutan",
+    "ko_name": "부탄"
+  },
+  {
+    "abbr": "C.A.R.",
+    "name": "Central African Rep.",
+    "ko_name": "중앙아프리카 공화국"
+  },
+  {
+    "abbr": "Switz.",
+    "name": "Switzerland",
+    "ko_name": "스위스"
+  },
+  {
+    "abbr": "Cam.",
+    "name": "Cameroon",
+    "ko_name": "카메룬"
+  },
+  {
+    "abbr": "",
+    "name": "",
+    "ko_name": ""
+  },
+  {
+    "abbr": "Rep. Congo",
+    "name": "Congo (Brazzaville)",
+    "ko_name": "콩고(브라자빌)"
+  },
+  {
+    "abbr": "N. Cy.",
+    "name": "N. Cyprus",
+    "ko_name": "북키프로스"
+  },
+  {
+    "abbr": "Cyp.",
+    "name": "Cyprus",
+    "ko_name": "키프로스"
+  },
+  {
+    "abbr": "Cz. Rep.",
+    "name": "Czech Rep.",
+    "ko_name": "체코"
+  },
+  {
+    "abbr": "Ger.",
+    "name": "Germany",
+    "ko_name": "독일"
+  },
+  {
+    "abbr": "Dji.",
+    "name": "Djibouti",
+    "ko_name": "지부티"
+  },
+  {
+    "abbr": "Den.",
+    "name": "Denmark",
+    "ko_name": "덴마크"
+  },
+  {
+    "abbr": "Alg.",
+    "name": "Algeria",
+    "ko_name": "알제리"
+  },
+  {
+    "abbr": "Egypt",
+    "name": "Egypt",
+    "ko_name": "이집트"
+  },
+  {
+    "abbr": "Erit.",
+    "name": "Eritrea",
+    "ko_name": "에리트레아"
+  },
+  {
+    "abbr": "Dhek.",
+    "name": "Dhekelia",
+    "ko_name": "데켈리아"
+  },
+  {
+    "abbr": "Est.",
+    "name": "Estonia",
+    "ko_name": "에스토니아"
+  },
+  {
+    "abbr": "Eth.",
+    "name": "Ethiopia",
+    "ko_name": "에티오피아"
+  },
+  {
+    "abbr": "Fin.",
+    "name": "Finland",
+    "ko_name": "핀란드"
+  },
+  {
+    "abbr": "Fr.",
+    "name": "France",
+    "ko_name": "프랑스"
+  },
+  {
+    "abbr": "Gabon",
+    "name": "Gabon",
+    "ko_name": "가봉"
+  },
+  {
+    "abbr": "Gaza",
+    "name": "Gaza",
+    "ko_name": "가자"
+  },
+  {
+    "abbr": "U.K.",
+    "name": "United Kingdom",
+    "ko_name": "영국"
+  },
+  {
+    "abbr": "Geo.",
+    "name": "Georgia",
+    "ko_name": "조지아"
+  },
+  {
+    "abbr": "Ghana",
+    "name": "Ghana",
+    "ko_name": "가나"
+  },
+  {
+    "abbr": "Eq. G.",
+    "name": "Eq. Guinea",
+    "ko_name": "에콰도르 기니"
+  },
+  {
+    "abbr": "Greece",
+    "name": "Greece",
+    "ko_name": "그리스"
+  },
+  {
+    "abbr": "Cro.",
+    "name": "Croatia",
+    "ko_name": "크로아티아"
+  },
+  {
+    "abbr": "Hun.",
+    "name": "Hungary",
+    "ko_name": "헝가리"
+  },
+  {
+    "abbr": "India",
+    "name": "India",
+    "ko_name": "인도"
+  },
+  {
+    "abbr": "Iran",
+    "name": "Iran",
+    "ko_name": "이란"
+  },
+  {
+    "abbr": "Iraq",
+    "name": "Iraq",
+    "ko_name": "이라크"
+  },
+  {
+    "abbr": "Isr.",
+    "name": "Israel",
+    "ko_name": "이스라엘"
+  },
+  {
+    "abbr": "Italy",
+    "name": "Italy",
+    "ko_name": "이탈리아"
+  },
+  {
+    "abbr": "Jord.",
+    "name": "Jordan",
+    "ko_name": "요르단"
+  },
+  {
+    "abbr": "Bayk.",
+    "name": "Baykonur",
+    "ko_name": "바이코누르"
+  },
+  {
+    "abbr": "Kaz.",
+    "name": "Kazakhstan",
+    "ko_name": "카자흐스탄"
+  },
+  {
+    "abbr": "Ken.",
+    "name": "Kenya",
+    "ko_name": "케냐"
+  },
+  {
+    "abbr": "Kgz.",
+    "name": "Kyrgyzstan",
+    "ko_name": "키르기스스탄"
+  },
+  {
+    "abbr": "Kos.",
+    "name": "Kosovo",
+    "ko_name": "코소보"
+  },
+  {
+    "abbr": "Kwt.",
+    "name": "Kuwait",
+    "ko_name": "쿠웨이트"
+  },
+  {
+    "abbr": "Leb.",
+    "name": "Lebanon",
+    "ko_name": "레바논"
+  },
+  {
+    "abbr": "Libya",
+    "name": "Libya",
+    "ko_name": "리비아"
+  },
+  {
+    "abbr": "Liech.",
+    "name": "Liechtenstein",
+    "ko_name": "리히텐슈타인"
+  },
+  {
+    "abbr": "Sri L.",
+    "name": "Sri Lanka",
+    "ko_name": "스리랑카"
+  },
+  {
+    "abbr": "Lith.",
+    "name": "Lithuania",
+    "ko_name": "리투아니아"
+  },
+  {
+    "abbr": "Lux.",
+    "name": "Luxembourg",
+    "ko_name": "룩셈부르크"
+  },
+  {
+    "abbr": "Lat.",
+    "name": "Latvia",
+    "ko_name": "라트비아"
+  },
+  {
+    "abbr": "Mco.",
+    "name": "Monaco",
+    "ko_name": "모나코"
+  },
+  {
+    "abbr": "Mda.",
+    "name": "Moldova",
+    "ko_name": "몰도바"
+  },
+  {
+    "abbr": "Mald.",
+    "name": "Maldives",
+    "ko_name": "몰디브"
+  },
+  {
+    "abbr": "Mkd.",
+    "name": "Macedonia",
+    "ko_name": "마케도니아"
+  },
+  {
+    "abbr": "Malta",
+    "name": "Malta",
+    "ko_name": "몰타"
+  },
+  {
+    "abbr": "Mont.",
+    "name": "Montenegro",
+    "ko_name": "몬테네그로"
+  },
+  {
+    "abbr": "Niger",
+    "name": "Niger",
+    "ko_name": "니제르"
+  },
+  {
+    "abbr": "Nigeria",
+    "name": "Nigeria",
+    "ko_name": "나이지리아"
+  },
+  {
+    "abbr": "Neth.",
+    "name": "Netherlands",
+    "ko_name": "네덜란드"
+  },
+  {
+    "abbr": "Nor.",
+    "name": "Norway",
+    "ko_name": "노르웨이"
+  },
+  {
+    "abbr": "Nepal",
+    "name": "Nepal",
+    "ko_name": "네팔"
+  },
+  {
+    "abbr": "Oman",
+    "name": "Oman",
+    "ko_name": "오만"
+  },
+  {
+    "abbr": "Pak.",
+    "name": "Pakistan",
+    "ko_name": "파키스탄"
+  },
+  {
+    "abbr": "Pol.",
+    "name": "Poland",
+    "ko_name": "폴란드"
+  },
+  {
+    "abbr": "Qatar",
+    "name": "Qatar",
+    "ko_name": "카타르"
+  },
+  {
+    "abbr": "Rom.",
+    "name": "Romania",
+    "ko_name": "루마니아"
+  },
+  {
+    "abbr": "Saud.",
+    "name": "Saudi Arabia",
+    "ko_name": "사우디아라비아"
+  },
+  {
+    "abbr": "Sudan",
+    "name": "Sudan",
+    "ko_name": "수단"
+  },
+  {
+    "abbr": "S.M.",
+    "name": "San Marino",
+    "ko_name": "산마리노"
+  },
+  {
+    "abbr": "Solnd.",
+    "name": "Somaliland",
+    "ko_name": "소말릴란드"
+  },
+  {
+    "abbr": "Som.",
+    "name": "Somalia",
+    "ko_name": "소말리아"
+  },
+  {
+    "abbr": "Serb.",
+    "name": "Serbia",
+    "ko_name": "세르비아"
+  },
+  {
+    "abbr": "S.T.P.",
+    "name": "Sao Tome and Principe",
+    "ko_name": "상투메 프린시페"
+  },
+  {
+    "abbr": "Svk.",
+    "name": "Slovakia",
+    "ko_name": "슬로바키아"
+  },
+  {
+    "abbr": "Slo.",
+    "name": "Slovenia",
+    "ko_name": "슬로베니아"
+  },
+  {
+    "abbr": "Swe.",
+    "name": "Sweden",
+    "ko_name": "스웨덴"
+  },
+  {
+    "abbr": "Syria",
+    "name": "Syria",
+    "ko_name": "시리아"
+  },
+  {
+    "abbr": "Chad",
+    "name": "Chad",
+    "ko_name": "차드"
+  },
+  {
+    "abbr": "Togo",
+    "name": "Togo",
+    "ko_name": "토고"
+  },
+  {
+    "abbr": "Tjk.",
+    "name": "Tajikistan",
+    "ko_name": "타지키스탄"
+  },
+  {
+    "abbr": "Turkm.",
+    "name": "Turkmenistan",
+    "ko_name": "투르크메니스탄"
+  },
+  {
+    "abbr": "Tun.",
+    "name": "Tunisia",
+    "ko_name": "튀니지"
+  },
+  {
+    "abbr": "Tur.",
+    "name": "Turkey",
+    "ko_name": "터키"
+  },
+  {
+    "abbr": "Uga.",
+    "name": "Uganda",
+    "ko_name": "우간다"
+  },
+  {
+    "abbr": "Ukr.",
+    "name": "Ukraine",
+    "ko_name": "우크라이나"
+  },
+  {
+    "abbr": "Uzb.",
+    "name": "Uzbekistan",
+    "ko_name": "우즈베키스탄"
+  },
+  {
+    "abbr": "Vat.",
+    "name": "Vatican",
+    "ko_name": "바티칸"
+  },
+  {
+    "abbr": "W.B.",
+    "name": "West Bank",
+    "ko_name": "요르단강 서안 지구"
+  },
+  {
+    "abbr": "Akr.",
+    "name": "Akrotiri",
+    "ko_name": "아크로티리"
+  },
+  {
+    "abbr": "Yem.",
+    "name": "Yemen",
+    "ko_name": "예멘"
+  },
+  {
+    "abbr": "Aruba",
+    "name": "Aruba",
+    "ko_name": "아루바"
+  },
+  {
+    "abbr": "Ang.",
+    "name": "Anguilla",
+    "ko_name": "앵귈라"
+  },
+  {
+    "abbr": "And.",
+    "name": "Andorra",
+    "ko_name": "안도라"
+  },
+  {
+    "abbr": "Ant.B.",
+    "name": "Antigua and Barb.",
+    "ko_name": "앤티가 바부다"
+  },
+  {
+    "abbr": "B.F.",
+    "name": "Burkina Faso",
+    "ko_name": "부르키나파소"
+  },
+  {
+    "abbr": "Bhs.",
+    "name": "Bahamas",
+    "ko_name": "바하마"
+  },
+  {
+    "abbr": "St. B.",
+    "name": "St. Barthelemy",
+    "ko_name": "성 바르톨로메오"
+  },
+  {
+    "abbr": "Belize",
+    "name": "Belize",
+    "ko_name": "벨리즈"
+  },
+  {
+    "abbr": "Berm.",
+    "name": "Bermuda",
+    "ko_name": "버뮤다"
+  },
+  {
+    "abbr": "Barb.",
+    "name": "Barbados",
+    "ko_name": "바베이도스"
+  },
+  {
+    "abbr": "I.C.",
+    "name": "Ivory Coast",
+    "ko_name": "코트디부아르"
+  },
+  {
+    "abbr": "Col.",
+    "name": "Colombia",
+    "ko_name": "콜롬비아"
+  },
+  {
+    "abbr": "C.Vd.",
+    "name": "Cape Verde",
+    "ko_name": "카보베르데"
+  },
+  {
+    "abbr": "C.R.",
+    "name": "Costa Rica",
+    "ko_name": "코스타리카"
+  },
+  {
+    "abbr": "Cuba",
+    "name": "Cuba",
+    "ko_name": "쿠바"
+  },
+  {
+    "abbr": "Cur.",
+    "name": "CuraÃ§ao",
+    "ko_name": "큐라소"
+  },
+  {
+    "abbr": "Cym. Is.",
+    "name": "Cayman Is.",
+    "ko_name": "케이맨 제도"
+  },
+  {
+    "abbr": "D'inca",
+    "name": "Dominica",
+    "ko_name": "도미니카"
+  },
+  {
+    "abbr": "Dom. Rep.",
+    "name": "Dominican Rep.",
+    "ko_name": "도미니카 공화국"
+  },
+  {
+    "abbr": "Ecu.",
+    "name": "Ecuador",
+    "ko_name": "에콰도르"
+  },
+  {
+    "abbr": "Sp.",
+    "name": "Spain",
+    "ko_name": "스페인"
+  },
+  {
+    "abbr": "Faroe Is.",
+    "name": "Faroe Is.",
+    "ko_name": "페로 제도"
+  },
+  {
+    "abbr": "U.K.",
+    "name": "United Kingdom",
+    "ko_name": "영국"
+  },
+  {
+    "abbr": "Guern.",
+    "name": "Guernsey",
+    "ko_name": "건지섬"
+  },
+  {
+    "abbr": "Ghana",
+    "name": "Ghana",
+    "ko_name": "가나"
+  },
+  {
+    "abbr": "Gib.",
+    "name": "Gibraltar",
+    "ko_name": "지브롤터"
+  },
+  {
+    "abbr": "Gin.",
+    "name": "Guinea",
+    "ko_name": "기니"
+  },
+  {
+    "abbr": "Gambia",
+    "name": "Gambia",
+    "ko_name": "감비아"
+  },
+  {
+    "abbr": "GnB.",
+    "name": "Guinea Bissau",
+    "ko_name": "기니비사우"
+  },
+  {
+    "abbr": "Gren.",
+    "name": "Grenada",
+    "ko_name": "그레나다"
+  },
+  {
+    "abbr": "Guat.",
+    "name": "Guatemala",
+    "ko_name": "과테말라"
+  },
+  {
+    "abbr": "Guy.",
+    "name": "Guyana",
+    "ko_name": "가이아나"
+  },
+  {
+    "abbr": "Hond.",
+    "name": "Honduras",
+    "ko_name": "온두라스"
+  },
+  {
+    "abbr": "Haiti",
+    "name": "Haiti",
+    "ko_name": "아이티"
+  },
+  {
+    "abbr": "IoMan",
+    "name": "Isle of Man",
+    "ko_name": "맨섬"
+  },
+  {
+    "abbr": "Ire.",
+    "name": "Ireland",
+    "ko_name": "아일랜드"
+  },
+  {
+    "abbr": "Iceland",
+    "name": "Iceland",
+    "ko_name": "아이슬란드"
+  },
+  {
+    "abbr": "Jam.",
+    "name": "Jamaica",
+    "ko_name": "자메이카"
+  },
+  {
+    "abbr": "Jey.",
+    "name": "Jersey",
+    "ko_name": "저지"
+  },
+  {
+    "abbr": "St.K.N.",
+    "name": "St. Kitts and Nevis",
+    "ko_name": "세인트키츠 네비스"
+  },
+  {
+    "abbr": "Liberia",
+    "name": "Liberia",
+    "ko_name": "라이베리아"
+  },
+  {
+    "abbr": "S.L.",
+    "name": "Saint Lucia",
+    "ko_name": "세인트루시아"
+  },
+  {
+    "abbr": "St. M.",
+    "name": "St. Martin",
+    "ko_name": "세인트마틴"
+  },
+  {
+    "abbr": "Mor.",
+    "name": "Morocco",
+    "ko_name": "모로코"
+  },
+  {
+    "abbr": "Mali",
+    "name": "Mali",
+    "ko_name": "말리"
+  },
+  {
+    "abbr": "Mrt.",
+    "name": "Mauritania",
+    "ko_name": "모리타니"
+  },
+  {
+    "abbr": "Monts.",
+    "name": "Montserrat",
+    "ko_name": "몬세라트"
+  },
+  {
+    "abbr": "Nic.",
+    "name": "Nicaragua",
+    "ko_name": "니카라과"
+  },
+  {
+    "abbr": "P.R.",
+    "name": "Puerto Rico",
+    "ko_name": "푸에르토리코"
+  },
+  {
+    "abbr": "Port.",
+    "name": "Portugal",
+    "ko_name": "포르투갈"
+  },
+  {
+    "abbr": "W. Sah.",
+    "name": "W. Sahara",
+    "ko_name": "서사하라"
+  },
+  {
+    "abbr": "Sen.",
+    "name": "Senegal",
+    "ko_name": "세네갈"
+  },
+  {
+    "abbr": "S.L.",
+    "name": "Sierra Leone",
+    "ko_name": "시에라리온"
+  },
+  {
+    "abbr": "El. S.",
+    "name": "El Salvador",
+    "ko_name": "엘살바도르"
+  },
+  {
+    "abbr": "St. P.M.",
+    "name": "St. Pierre and Miquelon",
+    "ko_name": "생피에르 미켈롱"
+  },
+  {
+    "abbr": "Sur.",
+    "name": "Suriname",
+    "ko_name": "수리남"
+  },
+  {
+    "abbr": "T.C. Is.",
+    "name": "Turks and Caicos Is.",
+    "ko_name": "터크스 케이커스 제도"
+  },
+  {
+    "abbr": "Togo",
+    "name": "Togo",
+    "ko_name": "토고"
+  },
+  {
+    "abbr": "Tr.T.",
+    "name": "Trinidad and Tobago",
+    "ko_name": "트리니다드 토바고"
+  },
+  {
+    "abbr": "G. Bay",
+    "name": "Guantanamo Bay USNB",
+    "ko_name": "관타나모 만 미 해군 기지"
+  },
+  {
+    "abbr": "St.V.G.",
+    "name": "St. Vin. and Gren.",
+    "ko_name": "세인트 빈센트 및 그레나딘"
+  },
+  {
+    "abbr": "Ven.",
+    "name": "Venezuela",
+    "ko_name": "베네수엘라"
+  },
+  {
+    "abbr": "V.I. (Br.)",
+    "name": "British Virgin Is.",
+    "ko_name": "영국령 버진 제도"
+  },
+  {
+    "abbr": "V.I. (U.S.)",
+    "name": "U.S. Virgin Is.",
+    "ko_name": "미국령 버진아일랜드"
+  },
+  {
+    "abbr": "Pan.",
+    "name": "Panama",
+    "ko_name": "파나마"
+  },
+  {
+    "abbr": "Grlnd.",
+    "name": "Greenland",
+    "ko_name": "그린란드"
+  },
+  {
+    "abbr": "Kiribati",
+    "name": "Kiribati",
+    "ko_name": "키리바시"
+  }
+  ,
+  {
+    "abbr": "American Samoa",
+    "name": "American Samoa",
+    "ko_name": "미국령 사모아"
+  },
+  {
+    "abbr": "Tonga",
+    "name": "Tonga",
+    "ko_name": "통가"
+  },
+  {
+    "abbr": "Niue",
+    "name": "Niue",
+    "ko_name": "니우에"
+  },
+  {
+    "abbr": "Cook Is.",
+    "name": "Cook Is.",
+    "ko_name": "쿡 제도"
+  },
+  {
+    "abbr": "Fr. Polynesia",
+    "name": "Fr. Polynesia",
+    "ko_name": "폴리네시아"
+  },
+  {
+    "abbr": "Pitcairn Is.",
+    "name": "Pitcairn Is.",
+    "ko_name": "피트케언 제도"
+  },
+  {
+    "abbr": "Clipperton I.",
+    "name": "Clipperton I.",
+    "ko_name": "클리퍼턴 섬"
+  },
+  {
+    "abbr": "U.S. Minor Outlying Is.",
+    "name": "U.S. Minor Outlying Is.",
+    "ko_name": "미국령 소군도"
+  },
+  {
+    "abbr": "Mexico.",
+    "name": "Mexico",
+    "ko_name": "멕시코"
+  },
+  {
+    "abbr": "United States",
+    "name": "United States",
+    "ko_name": "미국"
+  },
+  {
+    "abbr": "Canada",
+    "name": "Canada",
+    "ko_name": "캐나다"
+  },
+  {
+    "abbr": "Wallis and Futuna",
+    "name": "Wallis and Futuna",
+    "ko_name": "월리스 푸투나"
+  }
+]

@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0"
+/>
+
+<title>Map Gallery Modal</title>
+
+<link
+  href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css"
+  rel="stylesheet"
+/>
+
+<style>
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+
+    margin: 0;
+
+    font-family: sans-serif;
+
+    background: #f4f4f4;
+  }
+
+  /* =========================
+     GALLERY
+  ========================= */
+
+  #gallery {
+
+    display: grid;
+
+    grid-template-columns:
+      repeat(auto-fill, minmax(220px, 1fr));
+
+    gap: 14px;
+
+    padding: 20px;
+  }
+
+  .photo-card {
+
+    background: white;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow:
+      0 2px 8px rgba(0,0,0,0.08);
+  }
+
+  .photo-card img {
+
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+  }
+
+  .photo-info {
+    padding: 12px;
+  }
+
+  /* =========================
+     MAP OPEN BUTTON
+  ========================= */
+
+  #mapOpenButton {
+
+    position: fixed;
+
+    right: 18px;
+    bottom: 18px;
+
+    width: 58px;
+    height: 58px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: white;
+
+    box-shadow:
+      0 4px 18px rgba(0,0,0,0.2);
+
+    cursor: pointer;
+
+    z-index: 9999;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+  }
+
+  #mapOpenButton img {
+
+    width: 28px;
+    height: 28px;
+
+    object-fit: contain;
+  }
+
+  /* =========================
+     MODAL BACKDROP
+  ========================= */
+
+  #mapBackdrop {
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+      rgba(0,0,0,0.45);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: 0.3s;
+
+    z-index: 9998;
+  }
+
+  #mapBackdrop.open {
+
+    opacity: 1;
+
+    pointer-events: auto;
+  }
+
+  /* =========================
+     MAP MODAL
+  ========================= */
+
+  #mapModal {
+
+    position: fixed;
+
+    top: 0;
+    right: -100%;
+
+    width: 420px;
+    max-width: 100%;
+
+    height: 100%;
+
+    background: white;
+
+    z-index: 9999;
+
+    transition: right 0.35s ease;
+
+    box-shadow:
+      -4px 0 20px rgba(0,0,0,0.2);
+  }
+
+  #mapModal.open {
+    right: 0;
+  }
+
+  #mapContainer {
+
+    width: 100%;
+    height: 100%;
+  }
+
+  /* =========================
+     CLOSE BUTTON
+  ========================= */
+
+  #mapCloseButton {
+
+    position: absolute;
+
+    top: 14px;
+    right: 14px;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: white;
+
+    box-shadow:
+      0 2px 8px rgba(0,0,0,0.2);
+
+    cursor: pointer;
+
+    z-index: 2;
+
+    font-size: 18px;
+  }
+
+  /* =========================
+     PIN
+  ========================= */
+
+  .photo-pin {
+
+    width: 18px;
+    height: 18px;
+
+    border-radius: 50%;
+
+    background: #ff4d4d;
+
+    border: 3px solid white;
+
+    box-shadow:
+      0 2px 8px rgba(0,0,0,0.3);
+
+    cursor: pointer;
+  }
+
+  /* =========================
+     MOBILE
+  ========================= */
+
+  @media (max-width: 768px) {
+
+    #mapModal {
+
+      width: 100%;
+
+      height: 70%;
+
+      top: auto;
+      bottom: -100%;
+
+      right: 0;
+
+      border-radius: 18px 18px 0 0;
+
+      transition: bottom 0.35s ease;
+    }
+
+    #mapModal.open {
+
+      bottom: 0;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<!-- =========================
+     GALLERY
+========================= -->
+
+<div id="gallery"></div>
+
+<!-- =========================
+     OPEN BUTTON
+========================= -->
+
+<button id="mapOpenButton">
+
+  <img
+    src="./map.png"
+  />
+
+</button>
+
+<!-- =========================
+     BACKDROP
+========================= -->
+
+<div id="mapBackdrop"></div>
+
+<!-- =========================
+     MAP MODAL
+========================= -->
+
+<div id="mapModal">
+
+  <button id="mapCloseButton">
+    ✕
+  </button>
+
+  <div id="mapContainer"></div>
+
+</div>
+
+<script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script>
+
+<script>
+
+  /* =========================
+     PHOTO DATA
+  ========================= */
+
+  const photos = [
+
+    {
+      fileName:
+        'https://picsum.photos/id/1015/600/400',
+
+      region: '서울',
+
+      lat: 37.5665,
+      lng: 126.9780
+    },
+
+    {
+      fileName:
+        'https://picsum.photos/id/1016/600/400',
+
+      region: '도쿄',
+
+      lat: 35.6764,
+      lng: 139.6500
+    },
+
+    {
+      fileName:
+        'https://picsum.photos/id/1018/600/400',
+
+      region: '부산',
+
+      lat: 35.1796,
+      lng: 129.0756
+    },
+
+    {
+      fileName:
+        'https://picsum.photos/id/1020/600/400',
+
+      region: '오사카',
+
+      lat: 34.6937,
+      lng: 135.5023
+    }
+
+  ];
+
+  /* =========================
+     GALLERY
+  ========================= */
+
+  function renderGallery(list) {
+
+    const gallery =
+      document.getElementById('gallery');
+
+    gallery.innerHTML = '';
+
+    list.forEach(photo => {
+
+      const card =
+        document.createElement('div');
+
+      card.className = 'photo-card';
+
+      card.innerHTML = `
+        <img src="${photo.fileName}" />
+
+        <div class="photo-info">
+          ${photo.region}
+        </div>
+      `;
+
+      gallery.appendChild(card);
+
+    });
+
+  }
+
+  renderGallery(photos);
+
+  /* =========================
+     MODAL
+  ========================= */
+
+  const mapModal =
+    document.getElementById('mapModal');
+
+  const mapBackdrop =
+    document.getElementById('mapBackdrop');
+
+  function openMap() {
+
+    mapModal.classList.add('open');
+
+    mapBackdrop.classList.add('open');
+
+    setTimeout(() => {
+      map.resize();
+    }, 350);
+  }
+
+  function closeMap() {
+
+    mapModal.classList.remove('open');
+
+    mapBackdrop.classList.remove('open');
+  }
+
+  document
+    .getElementById('mapOpenButton')
+    .onclick = openMap;
+
+  document
+    .getElementById('mapCloseButton')
+    .onclick = closeMap;
+
+  mapBackdrop.onclick = closeMap;
+
+  /* =========================
+     MAP
+  ========================= */
+
+  const map =
+    new maplibregl.Map({
+
+      container: 'mapContainer',
+
+      style:
+        'https://demotiles.maplibre.org/style.json',
+
+      center: [127.5, 36.2],
+
+      zoom: 3.5
+
+    });
+
+  map.addControl(
+    new maplibregl.NavigationControl(),
+    'top-left'
+  );
+
+  /* =========================
+     MARKERS
+  ========================= */
+
+  photos.forEach(photo => {
+
+    const el =
+      document.createElement('div');
+
+    el.className = 'photo-pin';
+
+    el.onclick = () => {
+
+      const filtered =
+        photos.filter(
+          p => p.region === photo.region
+        );
+
+      renderGallery(filtered);
+
+      map.flyTo({
+        center: [photo.lng, photo.lat],
+        zoom: 7
+      });
+
+      closeMap();
+    };
+
+    new maplibregl.Marker(el)
+      .setLngLat([
+        photo.lng,
+        photo.lat
+      ])
+      .addTo(map);
+
+  });
+
+</script>
+
+</body>
+</html>
